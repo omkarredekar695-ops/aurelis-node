@@ -1,0 +1,13 @@
+{
+  "name": "aurelis-realestate",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix frontend install",
+    "setup": "npm --prefix server run setup --",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix frontend run dev"
+  }
+}

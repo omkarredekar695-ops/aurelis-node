@@ -1,0 +1,9 @@
+{
+  "name": "aurelis-realestate-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "node scripts/photos.mjs && vite", "photos": "node scripts/photos.mjs", "build": "node scripts/photos.mjs && vite build", "preview": "vite preview" },
+  "dependencies": { "react": "^18.3.1", "react-dom": "^18.3.1" },
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^5.4.11" }
+}
